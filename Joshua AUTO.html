@@ -27,7 +27,11 @@ const titles = [
   "The East of the Jordan Inheritance Audio",
   "The West of the Jordan Inheritance Audio",
   "The Allotment for Judah Audio",
-  "The Allotment for Ephraim and Manasseh Audio"
+  "The Allotment for Ephraim and Manasseh Audio",
+  "The Allotment for Benjamin Audio",
+  "The Allotments for Simeon and Zebulun Audio",
+  "The Allotments for Issachar and Asher Audio",
+  "The Allotments for Naphtali and Dan Audio"
 ];
 
 const playlist = [];
@@ -52,7 +56,7 @@ function goToTrack() {
     player.src = playlist[currentTrackIndex];
     player.play();
   } else {
-    alert("Track number out of range. Please enter a number no greater than 34");
+    alert("Track number out of range. Please enter a number no greater than 42");
   }
 }
 
